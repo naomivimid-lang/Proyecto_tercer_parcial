@@ -43,6 +43,9 @@ En este apartado se agregará el enlace de la evidencia audiovisual donde se mue
 
 https://drive.google.com/file/d/19JXSzx2tHtXAkZNoiGniY-zyP1OAzLZs/view?usp=sharing
 
+**Enlace del APK:**
+https://drive.google.com/file/d/1Nxd3RsuttnsdhEcfWoWiG__ZEZbvLSXt/view?usp=sharing
+
 ## Requisitos para ejecutar el proyecto
 
 - Tener instalado Android Studio.
