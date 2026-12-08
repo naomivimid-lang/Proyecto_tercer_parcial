@@ -67,4 +67,11 @@ dependencies {
     implementation(libs.room.runtime)
     ksp(libs.room.compiler)
     implementation(libs.room.ktx)
+
+// ViewModel
+    implementation(libs.androidx.lifecycle.viewmodel.ktx)
+    implementation(libs.androidx.lifecycle.viewmodel.compose)
+
+// Lifecycle Compose
+    implementation("androidx.lifecycle:lifecycle-runtime-compose:2.11.1")
 }

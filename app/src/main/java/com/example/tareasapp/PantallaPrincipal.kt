@@ -23,7 +23,8 @@ fun PantallaPrincipal(
     alAgregar: () -> Unit,
     alEditar: (Tarea) -> Unit,
     alEliminar: (Tarea) -> Unit,
-    alCambiarEstado: (Tarea) -> Unit
+    alCambiarEstado: (Tarea) -> Unit,
+    alVolverInicio: () -> Unit
 ) {
     val completadas = tareas.count { it.completada }
     val pendientes = tareas.size - completadas
@@ -58,6 +59,17 @@ fun PantallaPrincipal(
                 .padding(padding)
                 .padding(horizontal = 20.dp)
         ) {
+
+            // Botón para regresar al inicio
+            TextButton(
+                onClick = alVolverInicio
+            ) {
+                Text(
+                    text = "← Volver al inicio",
+                    color = AzulPrincipal,
+                    fontWeight = FontWeight.Bold
+                )
+            }
 
             Spacer(modifier = Modifier.height(24.dp))
 
@@ -238,7 +250,9 @@ fun TarjetaTarea(
 
                 Checkbox(
                     checked = tarea.completada,
-                    onCheckedChange = { alCambiarEstado() },
+                    onCheckedChange = {
+                        alCambiarEstado()
+                    },
                     colors = CheckboxDefaults.colors(
                         checkedColor = VerdeCompletada,
                         uncheckedColor = AzulPrincipal
